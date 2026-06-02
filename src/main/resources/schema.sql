@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS gasto (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    dia INT,
+    descricao VARCHAR(255),
+    valor DECIMAL(19, 2)
+);

@@ -1,0 +1,2 @@
+DIA;DESCRICAO;VALOR
+2;gasolina;66.00
